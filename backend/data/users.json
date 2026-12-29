@@ -1,0 +1,29 @@
+[
+  {
+    "id": "usr_1795030411867_8jofkb",
+    "name": "Arjun Verma",
+    "email": "tuner_1795030411404@garage3d.in",
+    "phone": "",
+    "password": "$2a$12$BJpJj62uH.GfLROTbyYN7.mOzEygb4AwsuMDhNoDsuwIyvyG.XJEy",
+    "preferredLanguage": "hi",
+    "createdAt": "2026-11-18T19:33:31.867Z"
+  },
+  {
+    "id": "usr_1795373691509_opcj27",
+    "name": "Garage Tuner",
+    "email": "tuner@garage3d.in",
+    "phone": "",
+    "password": "$2a$12$UkeHwR2aJ2FMOIBBDzKuCu/0cdPPADwhYRrA6wNOOp6KTXb6TvZSi",
+    "preferredLanguage": "en",
+    "createdAt": "2026-11-22T18:54:51.509Z"
+  },
+  {
+    "id": "usr_1795374239933_f9gu27",
+    "name": "Arjun Verma",
+    "email": "tuner_1795374239670@garage3d.in",
+    "phone": "",
+    "password": "$2a$12$POhpOk5UNSv3gj7W8/XM2O4/xeEz2NqfqKcnZnhOqhy4eFte2dona",
+    "preferredLanguage": "hi",
+    "createdAt": "2026-11-22T19:03:59.933Z"
+  }
+]

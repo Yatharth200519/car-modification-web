@@ -1,0 +1,216 @@
+[
+  {
+    "id": "bld_1795030412353_iro1a",
+    "userId": "usr_1795030411867_8jofkb",
+    "userName": "Arjun Verma",
+    "shareCode": "THAR-B4P4",
+    "name": "Desert Storm Off-Roader",
+    "carId": "thar-4x4",
+    "carName": "Mahindra Thar 4x4",
+    "configuration": {
+      "paintColor": "#C2A374",
+      "paintFinish": "matte",
+      "suspension": "offroad-lift",
+      "wheelSizeInch": 17,
+      "wheelStyle": "beadlock",
+      "windowTintVlt": 70,
+      "bullbar": false,
+      "exhaust": "valvetronic"
+    },
+    "notes": "",
+    "rtoAssessment": {
+      "overallStatus": "CAUTION_REQUIRED",
+      "badgeColor": "amber",
+      "summary": "Conditional Legal: 1 item(s) require RTO RC endorsement or compliance care.",
+      "issues": [],
+      "cautions": [
+        {
+          "category": "Exhaust & Emissions",
+          "rule": "CMVR Rule 120 (Noise Limit)",
+          "severity": "WARNING",
+          "status": "CAUTION",
+          "description": "Valvetronic/Catback exhaust must maintain sound levels under 80 decibels in city modes. Keep electronic valves closed in residential & silent zones.",
+          "penalty": "₹1,000 - ₹5,000 fine if decibel limit breached"
+        }
+      ],
+      "approvals": [
+        {
+          "category": "Window Tint",
+          "status": "COMPLIANT",
+          "description": "Glass transparency meets OEM CMVR 70%+ visibility regulations."
+        },
+        {
+          "category": "Crash Guard",
+          "status": "COMPLIANT",
+          "description": "Stock or pedestrian-compliant OEM crumple zone maintained."
+        },
+        {
+          "category": "Body Color",
+          "status": "COMPLIANT",
+          "description": "Original factory registered shade maintained."
+        },
+        {
+          "category": "Wheel Upsizing",
+          "status": "COMPLIANT",
+          "description": "OEM wheel sizing compliant with ARAI approved fitment."
+        },
+        {
+          "category": "Lighting System",
+          "status": "COMPLIANT",
+          "description": "White/warm road-legal beam pattern aligned to CMVR headlamp regulations."
+        }
+      ],
+      "totalViolations": 0,
+      "totalCautions": 1
+    },
+    "terrainAssessment": {
+      "baseClearanceMm": 226,
+      "suspensionDeltaMm": 50,
+      "tyreDeltaMm": 0,
+      "effectiveClearanceMm": 276,
+      "scrapeRisk": "NEGLIGIBLE",
+      "badgeColor": "teal",
+      "warningMessage": "Massive 276mm clearance! Ready for Ladakh trails, Western Ghats slush, broken rural roads, and torrential monsoon water wading.",
+      "cityHumpClearanceMarginMm": 126,
+      "ircHumpClearanceMarginMm": 176
+    },
+    "priceEstimate": {
+      "partsCount": 3,
+      "parts": [
+        {
+          "category": "Alloy Wheels & Tyres",
+          "name": "17\" Heavy-Duty Beadlock Off-Road Wheels + AT Tyres",
+          "priceInr": 72000
+        },
+        {
+          "category": "Suspension Setup",
+          "name": "Ironman 4x4 Heavy-Duty 2-Inch Gas Lift Kit (+50mm)",
+          "priceInr": 78000
+        },
+        {
+          "category": "Performance Exhaust",
+          "name": "Wireless Valvetronic Dual-Mode Exhaust (Quiet / Beast Modes)",
+          "priceInr": 68000
+        }
+      ],
+      "subtotalInr": 218000,
+      "laborInr": 17440,
+      "gstInr": 42379,
+      "grandTotalInr": 277819,
+      "emiProjections": {
+        "months12": 24360,
+        "months24": 12756,
+        "months36": 8899,
+        "months48": 6980
+      }
+    },
+    "createdAt": "2026-11-18T19:33:32.353Z"
+  },
+  {
+    "id": "bld_1795374240198_fqmbm",
+    "userId": "usr_1795374239933_f9gu27",
+    "userName": "Arjun Verma",
+    "shareCode": "THAR-FZM2",
+    "name": "Desert Storm Off-Roader",
+    "carId": "thar-4x4",
+    "carName": "Mahindra Thar 4x4",
+    "configuration": {
+      "paintColor": "#C2A374",
+      "paintFinish": "matte",
+      "suspension": "offroad-lift",
+      "wheelSizeInch": 17,
+      "wheelStyle": "beadlock",
+      "windowTintVlt": 70,
+      "bullbar": false,
+      "exhaust": "valvetronic"
+    },
+    "notes": "",
+    "rtoAssessment": {
+      "overallStatus": "CAUTION_REQUIRED",
+      "badgeColor": "amber",
+      "summary": "Conditional Legal: 1 item(s) require RTO RC endorsement or compliance care.",
+      "issues": [],
+      "cautions": [
+        {
+          "category": "Exhaust & Emissions",
+          "rule": "CMVR Rule 120 (Noise Limit)",
+          "severity": "WARNING",
+          "status": "CAUTION",
+          "description": "Valvetronic/Catback exhaust must maintain sound levels under 80 decibels in city modes. Keep electronic valves closed in residential & silent zones.",
+          "penalty": "₹1,000 - ₹5,000 fine if decibel limit breached"
+        }
+      ],
+      "approvals": [
+        {
+          "category": "Window Tint",
+          "status": "COMPLIANT",
+          "description": "Glass transparency meets OEM CMVR 70%+ visibility regulations."
+        },
+        {
+          "category": "Crash Guard",
+          "status": "COMPLIANT",
+          "description": "Stock or pedestrian-compliant OEM crumple zone maintained."
+        },
+        {
+          "category": "Body Color",
+          "status": "COMPLIANT",
+          "description": "Original factory registered shade maintained."
+        },
+        {
+          "category": "Wheel Upsizing",
+          "status": "COMPLIANT",
+          "description": "OEM wheel sizing compliant with ARAI approved fitment."
+        },
+        {
+          "category": "Lighting System",
+          "status": "COMPLIANT",
+          "description": "White/warm road-legal beam pattern aligned to CMVR headlamp regulations."
+        }
+      ],
+      "totalViolations": 0,
+      "totalCautions": 1
+    },
+    "terrainAssessment": {
+      "baseClearanceMm": 226,
+      "suspensionDeltaMm": 50,
+      "tyreDeltaMm": 0,
+      "effectiveClearanceMm": 276,
+      "scrapeRisk": "NEGLIGIBLE",
+      "badgeColor": "teal",
+      "warningMessage": "Massive 276mm clearance! Ready for Ladakh trails, Western Ghats slush, broken rural roads, and torrential monsoon water wading.",
+      "cityHumpClearanceMarginMm": 126,
+      "ircHumpClearanceMarginMm": 176
+    },
+    "priceEstimate": {
+      "partsCount": 3,
+      "parts": [
+        {
+          "category": "Alloy Wheels & Tyres",
+          "name": "17\" Heavy-Duty Beadlock Off-Road Wheels + AT Tyres",
+          "priceInr": 72000
+        },
+        {
+          "category": "Suspension Setup",
+          "name": "Ironman 4x4 Heavy-Duty 2-Inch Gas Lift Kit (+50mm)",
+          "priceInr": 78000
+        },
+        {
+          "category": "Performance Exhaust",
+          "name": "Wireless Valvetronic Dual-Mode Exhaust (Quiet / Beast Modes)",
+          "priceInr": 68000
+        }
+      ],
+      "subtotalInr": 218000,
+      "laborInr": 17440,
+      "gstInr": 42379,
+      "grandTotalInr": 277819,
+      "emiProjections": {
+        "months12": 24360,
+        "months24": 12756,
+        "months36": 8899,
+        "months48": 6980
+      }
+    },
+    "createdAt": "2026-11-22T19:04:00.198Z"
+  }
+]
